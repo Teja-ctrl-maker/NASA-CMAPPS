@@ -1,0 +1,24 @@
+{
+  "development_engines": [
+    2,
+    5,
+    10,
+    16,
+    18,
+    20
+  ],
+  "age_control": "age_offset_0",
+  "hybrid": "residual_ridge_weight_0.25_offset_3",
+  "specifications": {
+    "age_offset_0": [
+      "age",
+      0.0,
+      0
+    ],
+    "residual_ridge_weight_0.25_offset_3": [
+      "residual_ridge",
+      0.25,
+      3
+    ]
+  }
+}

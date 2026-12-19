@@ -1,0 +1,15 @@
+{
+  "model": "tree_mean",
+  "weight": 0.75,
+  "policy": "both",
+  "ds02_units": [
+    2002,
+    2005,
+    2010,
+    2016,
+    2018,
+    2020
+  ],
+  "bounded_rule_sha256": "58ce624dd0289c6f125507cc13fdc9ca36757cbff2e5e856814a361d26fa587d",
+  "bundle_sha256": "7b8be8f82a32312d1541a308f5da47893b8f5c3716cdfefecc475e33e1adecfb"
+}

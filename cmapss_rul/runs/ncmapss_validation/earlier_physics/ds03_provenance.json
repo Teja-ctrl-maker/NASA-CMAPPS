@@ -1,0 +1,13 @@
+{
+  "source": "https://github.com/alovberg/tiny-N-CMAPSS/tree/b915997ff8d571f4e9d091954d6556835f212ded",
+  "sha256": "c091077acba202e7b2bfc30226aa177db32f6a5333f0a41d15a40a70a586b5a0",
+  "units": 15,
+  "flights": 1101,
+  "telemetry": "Every 100th sample within each engine, stored at half precision",
+  "duration_proxy": "Retained sample count times 100 for each completed flight",
+  "training": "DS02 development only; no DS03 fit or tuning",
+  "paired_rmse_delta_engine_bootstrap_95": [
+    -0.34589342763611314,
+    -0.03527416973302442
+  ]
+}

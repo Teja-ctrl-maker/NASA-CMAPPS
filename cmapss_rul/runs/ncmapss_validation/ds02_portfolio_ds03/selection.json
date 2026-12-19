@@ -1,0 +1,32 @@
+{
+  "spec": [
+    [
+      "gradient_boosting:feasible_mix",
+      "knn:raw"
+    ],
+    [
+      0.75,
+      0.25
+    ],
+    0.5,
+    "all"
+  ],
+  "members_retained": [
+    "gradient_boosting:feasible_mix",
+    "knn:raw",
+    "random_forest:feasible_mix",
+    "extra_trees:feasible_mix",
+    "kernel_ridge:feasible_mix",
+    "svr:feasible_mix"
+  ],
+  "bundle_sha256": "c188bd034e7a928c4d46b459a25bf05572a3395a77ac4fb04b66d8fdac8758c8",
+  "candidate_count": 1328,
+  "ds02_engines": [
+    2002,
+    2005,
+    2010,
+    2016,
+    2018,
+    2020
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "Exposure only": [
+    "duration_kernel_narrow",
+    "",
+    0,
+    3
+  ],
+  "Exposure + sensors": [
+    "duration_kernel_narrow",
+    "residual_ridge",
+    0.5,
+    0
+  ]
+}

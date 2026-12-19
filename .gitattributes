@@ -1,0 +1,3 @@
+# The final router checks SHA-256 of the original selection manifests.
+**/selection.json -text
+*.joblib binary

@@ -1,0 +1,23 @@
+{
+  "rule": {
+    "mode": "fast_exponential",
+    "trigger": 0.02,
+    "ramp": 0.04,
+    "weight": 0.5
+  },
+  "earlier_spec": [
+    "fast_exponential",
+    0.06,
+    0.1,
+    1.0
+  ],
+  "development_sha256": "05388637f3782ebb07c59b5767e8f156637dfbcb8011a4ab1f48c0e4a9a51b64",
+  "ds02_development_engines": [
+    2002,
+    2005,
+    2010,
+    2016,
+    2018,
+    2020
+  ]
+}

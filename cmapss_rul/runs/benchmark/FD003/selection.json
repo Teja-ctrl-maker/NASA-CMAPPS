@@ -1,0 +1,210 @@
+{
+  "version": 1,
+  "subset": "FD003",
+  "winner": "forest:regime:30:raw",
+  "choice": {
+    "forest:regime:30:raw": 1.0
+  },
+  "comparisons": {
+    "boosted": {
+      "boosted:regime:30:raw": 1.0
+    },
+    "best_single": {
+      "forest:regime:30:raw": 1.0
+    },
+    "age": {
+      "age:regime:30:raw": 1.0
+    },
+    "ridge": {
+      "ridge:regime:30:raw": 1.0
+    },
+    "forest": {
+      "forest:regime:30:raw": 1.0
+    }
+  },
+  "candidates": [
+    {
+      "kind": "age",
+      "mode": "regime",
+      "window": 30,
+      "cap": null
+    },
+    {
+      "kind": "ridge",
+      "mode": "regime",
+      "window": 30,
+      "cap": null
+    },
+    {
+      "kind": "forest",
+      "mode": "regime",
+      "window": 30,
+      "cap": null
+    },
+    {
+      "kind": "boosted",
+      "mode": "regime",
+      "window": 30,
+      "cap": null
+    },
+    {
+      "kind": "lstm",
+      "mode": "regime",
+      "window": 30,
+      "cap": null
+    },
+    {
+      "kind": "lstm",
+      "mode": "regime",
+      "window": 60,
+      "cap": null
+    },
+    {
+      "kind": "tcn",
+      "mode": "regime",
+      "window": 30,
+      "cap": null
+    },
+    {
+      "kind": "tcn",
+      "mode": "regime",
+      "window": 60,
+      "cap": null
+    },
+    {
+      "kind": "boosted",
+      "mode": "regime",
+      "window": 30,
+      "cap": 125
+    },
+    {
+      "kind": "lstm",
+      "mode": "regime",
+      "window": 30,
+      "cap": 125
+    },
+    {
+      "kind": "tcn",
+      "mode": "regime",
+      "window": 30,
+      "cap": 125
+    }
+  ],
+  "training_file_sha256": "61727a12b11df49cb49ca81b15fc2a6360036ab4041465266387874a5a10409c",
+  "validation_folds": [
+    [
+      32,
+      65,
+      90,
+      74,
+      56,
+      8,
+      95,
+      63,
+      62,
+      16,
+      17,
+      27,
+      33,
+      36,
+      67,
+      71
+    ],
+    [
+      7,
+      47,
+      98,
+      61,
+      100,
+      54,
+      66,
+      91,
+      41,
+      70,
+      6,
+      75,
+      18,
+      26,
+      23,
+      88
+    ],
+    [
+      73,
+      2,
+      77,
+      80,
+      86,
+      10,
+      14,
+      48,
+      29,
+      64,
+      84,
+      46,
+      52,
+      19,
+      45,
+      83
+    ],
+    [
+      37,
+      39,
+      97,
+      28,
+      82,
+      9,
+      25,
+      1,
+      21,
+      96,
+      4,
+      30,
+      59,
+      22,
+      44,
+      43
+    ],
+    [
+      35,
+      13,
+      72,
+      60,
+      53,
+      40,
+      92,
+      5,
+      55,
+      3,
+      68,
+      42,
+      50,
+      31,
+      11,
+      34
+    ]
+  ],
+  "calibration_engines": [
+    78,
+    51,
+    24,
+    69,
+    93,
+    15,
+    89,
+    99,
+    49,
+    57,
+    87,
+    85,
+    12,
+    38,
+    76,
+    79,
+    81,
+    94,
+    58,
+    20
+  ],
+  "calibration_rank": 19,
+  "interval_radius": 126.70654835063922
+}

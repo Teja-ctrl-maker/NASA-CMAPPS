@@ -1,0 +1,18 @@
+{
+  "bundle_sha256": "ae66a6a617f6845318b6f26bac11558178c6ce2b7a8fcd03253bcde9366d8210",
+  "earlier_selection_sha256": "473740db0ac255d268563329305c9e87578ce785b45cff4d7c6f1b6b7ff6c410",
+  "earlier_spec": [
+    "fast_exponential",
+    0.06,
+    0.1,
+    1.0
+  ],
+  "prior_spec": [
+    "exponential",
+    0.08,
+    1.0
+  ],
+  "calibration": "Deterministic materialization from the six original DS02 development engines only",
+  "replay_flights": 202,
+  "replay_max_absolute_difference": 2.842170943040401e-14
+}

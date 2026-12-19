@@ -1,0 +1,43 @@
+{
+  "global_bundle_sha256": "b4b2016f21093323dba2d5b8125d5229f1ece9ab7cdf55c0a79697600f533acc",
+  "ds02_oof_sha256": "7feb9ad974dfbe527e6f05335ce1c1ed4f811112942a3ceedb10d5c06d5c5808",
+  "ds02_engines": [
+    2002,
+    2005,
+    2010,
+    2016,
+    2018,
+    2020
+  ],
+  "gate": "Bounded RUL: early above 35; late below 25; linear transition",
+  "members": [
+    "gradient_boosting:feasible_mix",
+    "knn:raw",
+    "random_forest:feasible_mix",
+    "extra_trees:feasible_mix",
+    "kernel_ridge:feasible_mix",
+    "svr:feasible_mix"
+  ],
+  "weights": [
+    [
+      0.3688650735566713,
+      0.13115075879156124,
+      0.03221894305051744,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.275567445916391,
+      0.04282270728059122,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "ds02_weight_fitting_r2": {
+    "stacked": 0.9004286812307543,
+    "stage_stack": 0.9006142757737983
+  }
+}

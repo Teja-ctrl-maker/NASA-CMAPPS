@@ -1,0 +1,12 @@
+{
+  "candidate": [
+    "exponential",
+    0.08,
+    1.0
+  ],
+  "development_pass": false,
+  "terminal_weights": [
+    57.21416736858733,
+    21.13138915465315
+  ]
+}

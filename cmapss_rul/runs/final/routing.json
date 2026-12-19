@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "routes": {
+    "FD001": {
+      "source": "transfer",
+      "model": "trend_median_guard",
+      "bundle_sha256": "549102b070e0c93a3523507620968133633eea9d6333e084a0effd1488a683fd",
+      "selection_sha256": "62d21089fcc02c055a1d9f05a82cf997aab27990ba327ca12e99d42521490b37",
+      "decision_reasons": [
+        "Challenger cleared validation and benchmark checks"
+      ]
+    },
+    "FD002": {
+      "source": "transfer",
+      "model": "trend_median_guard",
+      "bundle_sha256": "8e187213afdccdde8160a7c4661df89cb6e915dc0c8bfb38887aae1805af3f27",
+      "selection_sha256": "dc45d05a8ddb333152f20c95133e26eec3f3c596bf94470d68c30030e2849f09",
+      "decision_reasons": [
+        "Challenger cleared validation and benchmark checks"
+      ]
+    },
+    "FD003": {
+      "source": "followup",
+      "model": "trend_median_guard",
+      "bundle_sha256": "1318bddd90b7d0faa8df70e035fecc4878af61b64a983c32d94bc79907a439d6",
+      "selection_sha256": "50fde8fff35c11ba6f85e1ba58184e338ff47383548b46968a58e448140f81a4",
+      "decision_reasons": [
+        "Challenger cleared validation and benchmark checks"
+      ]
+    },
+    "FD004": {
+      "source": "followup",
+      "model": "trend_median_guard",
+      "bundle_sha256": "2e03584a1ca32e984567f39732bb36144a21aef0624dcc558ff5b82c50975f42",
+      "selection_sha256": "d3f474af1e8b9b10ab6e46aa2560a4839e62df43b8b939cf00fa6483cb071380",
+      "decision_reasons": [
+        "Challenger cleared validation and benchmark checks"
+      ]
+    }
+  }
+}

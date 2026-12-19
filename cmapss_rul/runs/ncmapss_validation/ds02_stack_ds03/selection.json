@@ -1,0 +1,20 @@
+{
+  "weights": {
+    "gradient_boosting:feasible_mix": 0.34809652347402903,
+    "knn:raw": 0.1347029221629319,
+    "random_forest:feasible_mix": 0.0,
+    "extra_trees:feasible_mix": 0.0,
+    "kernel_ridge:feasible_mix": 0.0,
+    "svr:feasible_mix": 0.0
+  },
+  "incumbent_weight": 0.5172005543630391,
+  "sha256": "b4b2016f21093323dba2d5b8125d5229f1ece9ab7cdf55c0a79697600f533acc",
+  "ds02_engines": [
+    2002,
+    2005,
+    2010,
+    2016,
+    2018,
+    2020
+  ]
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+/CMAPSSData/
+/CMAPSS_clean/
+/NASA-C-MAPSS.zip
+/cmapss_rul/runs/
+/predictions/
+/final_predictions.csv
+*.h5
+*.partial

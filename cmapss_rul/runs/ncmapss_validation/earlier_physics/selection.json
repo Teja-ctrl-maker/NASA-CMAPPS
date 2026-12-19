@@ -1,0 +1,15 @@
+{
+  "earlier_spec": [
+    "fast_exponential",
+    0.06,
+    0.1,
+    1.0
+  ],
+  "development_eligible": true,
+  "trained_on": "Six DS02 development engines",
+  "prior_spec": [
+    "exponential",
+    0.08,
+    1.0
+  ]
+}

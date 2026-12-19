@@ -1,0 +1,14 @@
+{
+  "method": "huber_0.5",
+  "weight": 0.25,
+  "direction": "both",
+  "sha256": "003b85f228f564c617904379e0c931df48cfe35e37a34cc6a88840ba2b5995ce",
+  "training_engines": [
+    2002,
+    2005,
+    2010,
+    2016,
+    2018,
+    2020
+  ]
+}

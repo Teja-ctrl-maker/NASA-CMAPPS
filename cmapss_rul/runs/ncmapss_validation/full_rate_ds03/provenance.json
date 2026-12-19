@@ -1,0 +1,19 @@
+{
+  "nasa_member": {
+    "source": "https://phm-datasets.s3.amazonaws.com/NASA/17.+Turbofan+Engine+Degradation+Simulation+Data+Set+2.zip",
+    "archive_etag": "\"bc0e65c8560b05cec3f88f964c32c403-918\"",
+    "member": "data_set/N-CMAPSS_DS03-012.h5",
+    "bytes": 3693395776,
+    "crc32": "09436ac4",
+    "sha256": "f67cc4bd0cf927f09eb8e0198bd62c777e1c6213177cfc46d81cc43bba52c333",
+    "compressed_checkpoint": 2930418532
+  },
+  "engines": 15,
+  "flights": 1101,
+  "source_1hz_rows": 9822837,
+  "rmse_delta_95_paired_engine_bootstrap": [
+    -0.32013878904845827,
+    0.018766091523831758
+  ],
+  "frozen_bundle_sha256": "ae66a6a617f6845318b6f26bac11558178c6ce2b7a8fcd03253bcde9366d8210"
+}
